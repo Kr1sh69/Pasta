@@ -1,0 +1,4 @@
+Pandas in separate virtual environment
+3.1.2
+Pandas in clean control environment
+None
