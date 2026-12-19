@@ -1,6 +1,6 @@
 # Version control | LOCKDOWN and the recipe lab
 
-[Game source](LOCKDOWN/) · [Seven Git tasks](#seven-git-tasks) · [Additional Python exercises](practice/) · [Portfolio files](docs/) · [Production line](https://github.com/Kr1sh69/MES)
+[Live portfolio](https://kr1sh69.github.io/Pasta/) · [Game source](LOCKDOWN/) · [Seven Git tasks](#seven-git-tasks) · [Additional Python exercises](practice/) · [Portfolio files](docs/) · [Production line](https://github.com/Kr1sh69/MES)
 
 ![LOCKDOWN start screen](evidence/menu.png)
 
@@ -39,11 +39,11 @@ The [course exercise](https://advancedprogrammingsrh.github.io/version-control.h
 | Step | Action | Check |
 |---|---|---|
 | 1 | Initialise my-recipes and import the previous recipe | Original Pasta commit 556dbc5 |
-| 2 | Stage and commit pancakes.txt | [Basic batter](https://github.com/Kr1sh69/Pasta/commit/96f11f81) |
-| 3 | Add chocolate chips and commit | [Recipe change](https://github.com/Kr1sh69/Pasta/commit/b84f0854) |
+| 2 | Stage and commit pancakes.txt | [Basic batter](https://github.com/Kr1sh69/Pasta/commit/96f11f81bb451d316f6dae7efd9bbfbf85fb3837) |
+| 3 | Add chocolate chips and commit | [Recipe change](https://github.com/Kr1sh69/Pasta/commit/b84f085410391c6295b721d5388c4466eac2a53c) |
 | 4 | Create vegan and substitute banana, oat milk and dairy-free chocolate | [Vegan version](https://github.com/Kr1sh69/Pasta/tree/vegan) |
 | 5 | Switch to master and check that egg and milk remain | [Before the merge](evidence/before-merge.txt) |
-| 6 | Merge vegan with --no-ff and inspect both parents | [Merge](https://github.com/Kr1sh69/Pasta/commit/e3cbb3ea) |
+| 6 | Merge vegan with --no-ff and inspect both parents | [Merge](https://github.com/Kr1sh69/Pasta/commit/e3cbb3ea19333e7005fba375ef9b8e0fc16f75e5) |
 | 7 | Delete the tracked recipe, restore it with git restore and compare hashes | [Local terminal record](evidence/recovery.txt) |
 
 The terminal record uses local commit IDs. GitHub recreated those commits through its Git API, so commit metadata and IDs differ. The restored file’s blob hash stays identical. To inspect the published graph from a fresh clone, run `git log --oneline --graph --all`. To inspect just the gameplay changes, run `git diff origin/original origin/game-v3 -- LOCKDOWN/lockdown.py`.
