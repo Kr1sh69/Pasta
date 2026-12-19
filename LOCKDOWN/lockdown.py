@@ -234,6 +234,16 @@ class Warden(Zombie):
         pygame.draw.rect(world, (40, 20, 20), (self.pos.x - 32, self.pos.y - self.r - 13, 64, 6))
         pygame.draw.rect(world, (220, 60, 50), (self.pos.x - 32, self.pos.y - self.r - 13, bar, 6))
 
+high_scores = []
+
+
+def record_score(kills):
+    """Keep the five best completed rounds for this session."""
+    high_scores.append(kills)
+    high_scores.sort(reverse=True)
+    del high_scores[5:]
+
+
 g = {"state": "MENU", "state_t": 0.0}
 
 def scatter_pickups(grid, ppos, kind, n):       # drop n pickups on random floor tiles
@@ -292,6 +302,7 @@ def update_play(dt):
         g["hurt_cd"] = 0.45
     if p.hp <= 0:
         g["state"], g["state_t"] = "DEAD", 0.0
+        record_score(g["kills"])
         play("lose")
         return
     for b in g["bullets"][:]:
@@ -319,6 +330,7 @@ def update_play(dt):
         pr = pygame.Rect(round(p.pos.x) - PLAYER_R, round(p.pos.y) - PLAYER_R, PLAYER_R * 2, PLAYER_R * 2).inflate(10, 10)
         if any(pr.colliderect(d) for d in g["doors"]):
             g["state"], g["state_t"] = "WIN", 0.0
+            record_score(g["kills"])
             play("win")
 
 def draw_world():
@@ -395,6 +407,11 @@ def draw_frame():
         elif state == "WIN":
             center_text(TITLE_FONT, "YOU ESCAPED", (120, 230, 140), 200)
             center_text(MEDIUM_FONT, f"Kills {g['kills']}     Click - menu", (200, 195, 180), 300)
+        if state in ("DEAD", "WIN"):
+            pygame.draw.rect(WIN, (17, 20, 27), (232, 358, 496, 96), border_radius=8)
+            center_text(SMALL_FONT, "SESSION HIGH SCORES   /   KILLS", (160, 202, 220), 376)
+            scores = "     ".join(f"#{i}  {v}" for i, v in enumerate(high_scores, 1))
+            center_text(MEDIUM_FONT, scores, (242, 217, 153), 409)
     m = pygame.mouse.get_pos()
     pygame.draw.line(WIN, (230, 220, 185), (m[0] - 12, m[1]), (m[0] + 12, m[1]), 1)
     pygame.draw.line(WIN, (230, 220, 185), (m[0], m[1] - 12), (m[0], m[1] + 12), 1)
@@ -414,7 +431,7 @@ def main():
                 elif state == "WIN": g["state"] = "MENU"
             elif event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
                 if state in ("PLAY", "DEAD"): g["state"] = "MENU"
-        if state == "PLAY": update_play(dt)
+        if g["state"] == "PLAY": update_play(dt)
         draw_frame()
         pygame.display.update()
     pygame.quit()
