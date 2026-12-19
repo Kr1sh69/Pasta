@@ -376,6 +376,7 @@ def draw_frame():
     if state == "MENU":
         WIN.fill((13, 12, 15))
         center_text(TITLE_FONT, "LOCKDOWN", (200, 55, 45), 150)
+        center_text(SMALL_FONT, "BLACKRIDGE PD    /    2026", (170, 165, 150), 535)
         center_text(MEDIUM_FONT, "BLACKRIDGE POLICE DEPARTMENT", (170, 165, 150), 230)
         center_text(SMALL_FONT, "WASD move   -   mouse aim   -   click shoot   -   Esc menu", (140, 136, 125), 290)
         if math.sin(pygame.time.get_ticks() / 300) > -0.3: center_text(BIG_FONT, "CLICK TO START", (225, 215, 190), 400)
