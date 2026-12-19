@@ -1,0 +1,20 @@
+## master
+Pancakes for two
+Whisk 150 g flour, 1 tsp baking powder and a pinch of salt.
+Beat in 1 egg, 200 ml milk and 1 tbsp neutral oil.
+Fold in 40 g chocolate chips just before cooking.
+Pour small rounds into a lightly oiled pan over medium heat.
+Flip when bubbles open, then cook until both sides are golden.
+diff --git a/pancakes.txt b/pancakes.txt
+index afafede..96f85a6 100644
+--- a/pancakes.txt
++++ b/pancakes.txt
+@@ -1,6 +1,6 @@
+ Pancakes for two
+ Whisk 150 g flour, 1 tsp baking powder and a pinch of salt.
+-Beat in 1 egg, 200 ml milk and 1 tbsp neutral oil.
+-Fold in 40 g chocolate chips just before cooking.
++Beat in half a mashed banana, 200 ml oat milk and 1 tbsp neutral oil.
++Fold in 40 g dairy-free dark chocolate chips just before cooking.
+ Pour small rounds into a lightly oiled pan over medium heat.
+ Flip when bubbles open, then cook until both sides are golden.

@@ -1,0 +1,11 @@
+*   13a23f4 Merge vegan pancakes into master
+|\  
+| * 534c183 Use banana, oat milk and dairy-free chocolate
+|/  
+* 50cd1c6 Fold chocolate chips into the batter
+* 55d9eb1 Write a basic pancake recipe for two
+* 556dbc5 pasta
+100644 96f85a61b85e58653a375aec9e27a6e3ecfb94f8 0	pancakes.txt
+ D pancakes.txt
+Restored and identical to HEAD
+96f85a61b85e58653a375aec9e27a6e3ecfb94f8
