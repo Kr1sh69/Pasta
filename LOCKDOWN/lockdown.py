@@ -30,12 +30,12 @@ SOLID = "#o"
 
 # each zombie kind: hp, speed, sight, damage-per-second, radius
 KINDS = {
-    "W": {"hp": 3,  "speed": 60,  "sight": 190,  "dmg": 42, "r": 13},
+    "W": {"hp": 3,  "speed": 120,  "sight": 190,  "dmg": 42, "r": 13},
     "R": {"hp": 2,  "speed": 110, "sight": 240,  "dmg": 32, "r": 11},
     "G": {"hp": 32, "speed": 85,  "sight": 9999, "dmg": 45, "r": 22},
 }
 
-OFFICER_BLUE = (62, 92, 145)
+OFFICER_BLUE = (60, 211, 240)
 BULLET_TRAIL = (250, 220, 120)
 BLOOD = (150, 20, 25)
 DOOR_OPEN, DOOR_LOCKED = (90, 225, 120), (215, 60, 55)
@@ -376,6 +376,7 @@ def draw_frame():
     if state == "MENU":
         WIN.fill((13, 12, 15))
         center_text(TITLE_FONT, "LOCKDOWN", (200, 55, 45), 150)
+        center_text(SMALL_FONT, "BLACKRIDGE PD    /    2026", (170, 165, 150), 535)
         center_text(MEDIUM_FONT, "BLACKRIDGE POLICE DEPARTMENT", (170, 165, 150), 230)
         center_text(SMALL_FONT, "WASD move   -   mouse aim   -   click shoot   -   Esc menu", (140, 136, 125), 290)
         if math.sin(pygame.time.get_ticks() / 300) > -0.3: center_text(BIG_FONT, "CLICK TO START", (225, 215, 190), 400)
