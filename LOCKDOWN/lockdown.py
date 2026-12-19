@@ -30,7 +30,7 @@ SOLID = "#o"
 
 # each zombie kind: hp, speed, sight, damage-per-second, radius
 KINDS = {
-    "W": {"hp": 3,  "speed": 60,  "sight": 190,  "dmg": 42, "r": 13},
+    "W": {"hp": 3,  "speed": 120,  "sight": 190,  "dmg": 42, "r": 13},
     "R": {"hp": 2,  "speed": 110, "sight": 240,  "dmg": 32, "r": 11},
     "G": {"hp": 32, "speed": 85,  "sight": 9999, "dmg": 45, "r": 22},
 }
