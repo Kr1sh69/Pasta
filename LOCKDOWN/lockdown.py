@@ -35,7 +35,7 @@ KINDS = {
     "G": {"hp": 32, "speed": 85,  "sight": 9999, "dmg": 45, "r": 22},
 }
 
-OFFICER_BLUE = (62, 92, 145)
+OFFICER_BLUE = (60, 211, 240)
 BULLET_TRAIL = (250, 220, 120)
 BLOOD = (150, 20, 25)
 DOOR_OPEN, DOOR_LOCKED = (90, 225, 120), (215, 60, 55)
